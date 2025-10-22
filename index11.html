@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML-зображення (Етап 11)</title>
+</head>
+<body>
+    <h1>Додавання зображень в HTML</h1>
+    <p>Тег <code>&lt;img&gt;</code> використовується для вставки зображень у веб-сторінку. Це самозакриваючий тег.</p>
+
+    <h2>1. Зображення з правильним шляхом</h2>
+    <img 
+        src="https://placehold.co/300x150/008080/FFFFFF/png?text=HTML+IMAGE" 
+        alt="Геометричний прямокутник з написом HTML IMAGE" 
+        alt="HTML"
+        width="350" 
+        height="250"
+        style="border: 2px solid skyblue; border-radius: 10px;"
+    >
+    <p>Це зображення завантажується з інтернету за допомогою атрибута <code>src</code>.</p>
+
+    <h2>2. Зображення з неправильним шляхом (демонстрація alt)</h2>
+    <img 
+        src="помилка-шлях.png" 
+        alt="Альтернативний текст: зображення не завантажилось"
+        width="300" 
+        height="200"
+        style="border: 2px solid red; border-radius: 10px;"
+    >
+    <p>Якщо зображення не знайдено, браузер показує <strong>alt-текст</strong>.</p>
+
+    <hr>
+
+    <h3>Пояснення атрибутів:</h3>
+    <ul>
+        <li><strong>src</strong> — шлях до зображення (URL або локальний файл).</li>
+        <li><strong>alt</strong> — альтернативний текст, який з’являється, якщо зображення не завантажено.</li>
+        <li><strong>width</strong> і <strong>height</strong> — задають розміри зображення в пікселях.</li>
+    </ul>
+</body>
+</html>
